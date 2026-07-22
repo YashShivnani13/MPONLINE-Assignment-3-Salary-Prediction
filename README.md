@@ -1,8 +1,11 @@
 # Salary Prediction using Polynomial Regression
 
 **Name:** Yash Shivnani 
+
 **Registration Number:** 23BCE11008 
+
 **Application Number:** IN26011937 
+
 **Batch Number:** 1A  
 **Email:** yash.23bce11008@vitbhopal.ac.in
 
